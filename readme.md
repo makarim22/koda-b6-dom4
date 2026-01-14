@@ -1,3 +1,3 @@
 ## chessboard using DOM (dynamic)
 
-(chessboard.png)
+[!papan catur](chessboard.png)
